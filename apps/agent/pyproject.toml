@@ -18,3 +18,12 @@ dependencies = [
     "pydantic>=2.0.0,<3.0.0",
     "tavily-python>=0.7.21",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
